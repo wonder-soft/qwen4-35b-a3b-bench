@@ -1,0 +1,12 @@
+{
+  "ttft_s": 0.347,
+  "total_s": 137.725,
+  "prompt_tokens": 821,
+  "completion_tokens": 24000,
+  "reasoning_chars": 81271,
+  "answer_chars": 0,
+  "prompt_tok_s": 57.78,
+  "predicted_tok_s": 174.7,
+  "output_tok_s_wall": 174.26,
+  "files_extracted": []
+}

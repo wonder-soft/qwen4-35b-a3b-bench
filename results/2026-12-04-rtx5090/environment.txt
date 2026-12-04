@@ -1,0 +1,41 @@
+date: 2026-12-04T07:32:16Z
+NVIDIA GeForce RTX 5090, 32607 MiB, 595.112.07, 12.0
+llama.cpp: 1579b02545274244eb159d204218d8dfab37baf0 (build 12977)
+model: unsloth/Qwen4-35B-A3B-GGUF UD-Q4_K_M + mmproj-F16; n-gram table (per_layer_token_embd.weight) on host RAM via --override-tensor
+hf revision: 849378c8db0d4537b7c6731738147378729d8920 (Qwen/Qwen4-35B-A3B, base weights)
+Python 3.11.11
+go version go1.24.5 linux/amd64
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+Scala CLI version: 1.19.0
+tesseract 4.1.1
+server cmd:
+== serving ==
+  llama-server
+    --model
+    /root/models/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf
+    --alias
+    qwen4-35b-a3b
+    --host
+    127.0.0.1
+    --port
+    8000
+    --n-gpu-layers
+    99
+    --ctx-size
+    131072
+    --parallel
+    1
+    --flash-attn
+    on
+    --cache-type-k
+    q8_0
+    --cache-type-v
+    q8_0
+    --jinja
+    --reasoning-format
+    deepseek
+    --chat-template-kwargs
+    {"reasoning_effort": "high"}
+    --override-tensor
+    per_layer_token_embd.weight=CPU
+    --mmproj

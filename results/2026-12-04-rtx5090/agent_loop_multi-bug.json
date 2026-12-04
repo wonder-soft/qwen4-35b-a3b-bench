@@ -1,0 +1,1708 @@
+{
+  "summary": {
+    "episodes": 13,
+    "solved": 13,
+    "turns_per_episode": [
+      12,
+      13,
+      13,
+      11,
+      12,
+      13,
+      11,
+      13,
+      12,
+      11,
+      13,
+      11,
+      11
+    ],
+    "total_turns": 156,
+    "malformed_turns": 0,
+    "malformed_breakdown": {},
+    "turn_latency_s": {
+      "min": 0.17,
+      "median": 0.35,
+      "max": 2.67
+    }
+  },
+  "episodes": [
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.42,
+          "completion_tokens": 39,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 612,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 3,
+          "secs": 0.41,
+          "completion_tokens": 26,
+          "prompt_tokens": 1478,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.27,
+          "completion_tokens": 29,
+          "prompt_tokens": 1523,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 5,
+          "secs": 0.37,
+          "completion_tokens": 29,
+          "prompt_tokens": 2408,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 6,
+          "secs": 0.29,
+          "completion_tokens": 28,
+          "prompt_tokens": 2741,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 7,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 3278,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 8,
+          "secs": 2.27,
+          "completion_tokens": 395,
+          "prompt_tokens": 3559,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 1.24,
+          "completion_tokens": 203,
+          "prompt_tokens": 3834,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 4059,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 0.34,
+          "completion_tokens": 44,
+          "prompt_tokens": 4109,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # ingest\n   2| \n   3| Pipe-delimited record ingest and reporting. Run `pytest -q`."
+        },
+        {
+          "turn": 12,
+          "secs": 1.54,
+          "completion_tokens": 262,
+          "prompt_tokens": 4177,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs causing 4 test failures. In app/calc.py: average_score used floor division instead of true di"
+        }
+      ],
+      "n_turns": 12,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 1
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.38,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.25,
+          "completion_tokens": 26,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_pipeline.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.24,
+          "completion_tokens": 27,
+          "prompt_tokens": 693,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # ingest\n   2| \n   3| Pipe-delimited record ingest and reporting. Run `pytest -q`."
+        },
+        {
+          "turn": 5,
+          "secs": 0.27,
+          "completion_tokens": 29,
+          "prompt_tokens": 761,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 6,
+          "secs": 0.28,
+          "completion_tokens": 28,
+          "prompt_tokens": 1094,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 7,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 1631,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 8,
+          "secs": 0.28,
+          "completion_tokens": 29,
+          "prompt_tokens": 1912,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 9,
+          "secs": 0.3,
+          "completion_tokens": 16,
+          "prompt_tokens": 2797,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 10,
+          "secs": 2.09,
+          "completion_tokens": 345,
+          "prompt_tokens": 3663,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 11,
+          "secs": 1.5,
+          "completion_tokens": 252,
+          "prompt_tokens": 3927,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (619 bytes)"
+        },
+        {
+          "turn": 12,
+          "secs": 0.23,
+          "completion_tokens": 16,
+          "prompt_tokens": 4159,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 13,
+          "secs": 1.45,
+          "completion_tokens": 247,
+          "prompt_tokens": 4209,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs across two files: `average_score` used floor division (`//`) instead of true division, return"
+        }
+      ],
+      "n_turns": 13,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 2
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.45,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.25,
+          "completion_tokens": 27,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # ingest\n   2| \n   3| Pipe-delimited record ingest and reporting. Run `pytest -q`."
+        },
+        {
+          "turn": 4,
+          "secs": 0.25,
+          "completion_tokens": 29,
+          "prompt_tokens": 721,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 5,
+          "secs": 0.28,
+          "completion_tokens": 28,
+          "prompt_tokens": 1054,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 6,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 1591,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 7,
+          "secs": 0.27,
+          "completion_tokens": 26,
+          "prompt_tokens": 1872,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_pipeline.py"
+        },
+        {
+          "turn": 8,
+          "secs": 0.25,
+          "completion_tokens": 29,
+          "prompt_tokens": 1912,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 9,
+          "secs": 0.63,
+          "completion_tokens": 77,
+          "prompt_tokens": 2797,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 10,
+          "secs": 1.8,
+          "completion_tokens": 291,
+          "prompt_tokens": 3663,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 11,
+          "secs": 1.26,
+          "completion_tokens": 203,
+          "prompt_tokens": 3941,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 12,
+          "secs": 0.19,
+          "completion_tokens": 16,
+          "prompt_tokens": 4166,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 13,
+          "secs": 1.0,
+          "completion_tokens": 164,
+          "prompt_tokens": 4216,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs, all related to ordering/aggregation semantics:\n\n1. `app/calc.py::average_score` used floor d"
+        }
+      ],
+      "n_turns": 13,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 3
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.35,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.19,
+          "completion_tokens": 16,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 4,
+          "secs": 0.36,
+          "completion_tokens": 29,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 5,
+          "secs": 0.36,
+          "completion_tokens": 29,
+          "prompt_tokens": 2404,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 6,
+          "secs": 0.28,
+          "completion_tokens": 28,
+          "prompt_tokens": 2737,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 7,
+          "secs": 0.69,
+          "completion_tokens": 103,
+          "prompt_tokens": 3018,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 8,
+          "secs": 2.16,
+          "completion_tokens": 366,
+          "prompt_tokens": 3555,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 1.28,
+          "completion_tokens": 210,
+          "prompt_tokens": 3807,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (619 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.17,
+          "completion_tokens": 16,
+          "prompt_tokens": 4039,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.18,
+          "completion_tokens": 199,
+          "prompt_tokens": 4089,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs: integer floor division in average_score (now returns a float), and missing reverse=True in t"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 4
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.36,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.24,
+          "completion_tokens": 26,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_pipeline.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.17,
+          "completion_tokens": 16,
+          "prompt_tokens": 693,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 5,
+          "secs": 0.35,
+          "completion_tokens": 29,
+          "prompt_tokens": 1559,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 6,
+          "secs": 0.36,
+          "completion_tokens": 29,
+          "prompt_tokens": 2444,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 7,
+          "secs": 0.28,
+          "completion_tokens": 28,
+          "prompt_tokens": 2777,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 8,
+          "secs": 0.31,
+          "completion_tokens": 28,
+          "prompt_tokens": 3314,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 9,
+          "secs": 1.71,
+          "completion_tokens": 292,
+          "prompt_tokens": 3595,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 1.23,
+          "completion_tokens": 203,
+          "prompt_tokens": 3847,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 11,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 4072,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 12,
+          "secs": 1.1,
+          "completion_tokens": 188,
+          "prompt_tokens": 4122,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs: average_score used floor division instead of true division (app/calc.py), and both top_n (ap"
+        }
+      ],
+      "n_turns": 12,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 5
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.37,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.26,
+          "completion_tokens": 26,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_pipeline.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.47,
+          "completion_tokens": 27,
+          "prompt_tokens": 693,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # ingest\n   2| \n   3| Pipe-delimited record ingest and reporting. Run `pytest -q`."
+        },
+        {
+          "turn": 5,
+          "secs": 0.27,
+          "completion_tokens": 29,
+          "prompt_tokens": 761,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 6,
+          "secs": 0.28,
+          "completion_tokens": 28,
+          "prompt_tokens": 1094,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 7,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 1631,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 8,
+          "secs": 0.29,
+          "completion_tokens": 29,
+          "prompt_tokens": 1912,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 9,
+          "secs": 0.36,
+          "completion_tokens": 16,
+          "prompt_tokens": 2797,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 10,
+          "secs": 2.67,
+          "completion_tokens": 441,
+          "prompt_tokens": 3663,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 11,
+          "secs": 1.26,
+          "completion_tokens": 203,
+          "prompt_tokens": 3945,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 12,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 4170,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 13,
+          "secs": 2.06,
+          "completion_tokens": 361,
+          "prompt_tokens": 4220,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs, all sort/division related:\n\n1. `app/calc.py::average_score` — replaced floor division (`//`)"
+        }
+      ],
+      "n_turns": 13,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 6
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.4,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.36,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.2,
+          "completion_tokens": 16,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 4,
+          "secs": 0.52,
+          "completion_tokens": 29,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 5,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 1852,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 6,
+          "secs": 0.32,
+          "completion_tokens": 28,
+          "prompt_tokens": 2389,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 7,
+          "secs": 0.29,
+          "completion_tokens": 29,
+          "prompt_tokens": 2670,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 8,
+          "secs": 2.01,
+          "completion_tokens": 326,
+          "prompt_tokens": 3555,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 1.26,
+          "completion_tokens": 203,
+          "prompt_tokens": 3807,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.19,
+          "completion_tokens": 16,
+          "prompt_tokens": 4032,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.28,
+          "completion_tokens": 217,
+          "prompt_tokens": 4082,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs: average_score used floor division instead of true division (app/calc.py), and both top_n (ap"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 7
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.39,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.22,
+          "completion_tokens": 26,
+          "prompt_tokens": 608,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.23,
+          "completion_tokens": 26,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_pipeline.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.24,
+          "completion_tokens": 27,
+          "prompt_tokens": 693,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # ingest\n   2| \n   3| Pipe-delimited record ingest and reporting. Run `pytest -q`."
+        },
+        {
+          "turn": 5,
+          "secs": 0.27,
+          "completion_tokens": 29,
+          "prompt_tokens": 761,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 6,
+          "secs": 0.28,
+          "completion_tokens": 28,
+          "prompt_tokens": 1094,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 7,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 1631,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 8,
+          "secs": 0.29,
+          "completion_tokens": 29,
+          "prompt_tokens": 1912,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 9,
+          "secs": 0.79,
+          "completion_tokens": 105,
+          "prompt_tokens": 2797,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 10,
+          "secs": 2.13,
+          "completion_tokens": 353,
+          "prompt_tokens": 3663,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 11,
+          "secs": 1.44,
+          "completion_tokens": 237,
+          "prompt_tokens": 3915,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 12,
+          "secs": 0.23,
+          "completion_tokens": 16,
+          "prompt_tokens": 4140,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 13,
+          "secs": 1.42,
+          "completion_tokens": 244,
+          "prompt_tokens": 4190,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed 3 bugs: average_score used floor division instead of true division (app/calc.py), and both top_n (app/ca"
+        }
+      ],
+      "n_turns": 13,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 8
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.39,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.24,
+          "completion_tokens": 26,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_pipeline.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 693,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 5,
+          "secs": 0.34,
+          "completion_tokens": 28,
+          "prompt_tokens": 1026,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 6,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 1563,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 7,
+          "secs": 0.4,
+          "completion_tokens": 29,
+          "prompt_tokens": 1844,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 8,
+          "secs": 0.65,
+          "completion_tokens": 83,
+          "prompt_tokens": 2729,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 9,
+          "secs": 1.75,
+          "completion_tokens": 277,
+          "prompt_tokens": 3595,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 1.57,
+          "completion_tokens": 255,
+          "prompt_tokens": 3870,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 11,
+          "secs": 0.23,
+          "completion_tokens": 16,
+          "prompt_tokens": 4095,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 12,
+          "secs": 1.35,
+          "completion_tokens": 232,
+          "prompt_tokens": 4145,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs: integer floor division in average_score (now returns a float), and ascending sorts in top_n "
+        }
+      ],
+      "n_turns": 12,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 9
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.43,
+          "completion_tokens": 39,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.17,
+          "completion_tokens": 16,
+          "prompt_tokens": 612,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 3,
+          "secs": 0.33,
+          "completion_tokens": 26,
+          "prompt_tokens": 1478,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.25,
+          "completion_tokens": 29,
+          "prompt_tokens": 1523,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 5,
+          "secs": 0.27,
+          "completion_tokens": 28,
+          "prompt_tokens": 1856,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 6,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 2393,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 7,
+          "secs": 0.28,
+          "completion_tokens": 29,
+          "prompt_tokens": 2674,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 8,
+          "secs": 1.87,
+          "completion_tokens": 306,
+          "prompt_tokens": 3559,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 1.26,
+          "completion_tokens": 203,
+          "prompt_tokens": 3838,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 4063,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.14,
+          "completion_tokens": 193,
+          "prompt_tokens": 4113,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs in the source:\n\n1. `app/calc.py` — `average_score` used floor division (`//`), returning an i"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 10
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.38,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.23,
+          "completion_tokens": 26,
+          "prompt_tokens": 608,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.23,
+          "completion_tokens": 27,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # ingest\n   2| \n   3| Pipe-delimited record ingest and reporting. Run `pytest -q`."
+        },
+        {
+          "turn": 4,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 721,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 5,
+          "secs": 0.27,
+          "completion_tokens": 28,
+          "prompt_tokens": 1054,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 6,
+          "secs": 0.29,
+          "completion_tokens": 28,
+          "prompt_tokens": 1591,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 7,
+          "secs": 0.26,
+          "completion_tokens": 26,
+          "prompt_tokens": 1872,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_pipeline.py"
+        },
+        {
+          "turn": 8,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1912,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 9,
+          "secs": 0.73,
+          "completion_tokens": 89,
+          "prompt_tokens": 2797,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 10,
+          "secs": 1.83,
+          "completion_tokens": 296,
+          "prompt_tokens": 3663,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 11,
+          "secs": 1.43,
+          "completion_tokens": 235,
+          "prompt_tokens": 3915,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 12,
+          "secs": 0.22,
+          "completion_tokens": 16,
+          "prompt_tokens": 4140,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 13,
+          "secs": 1.18,
+          "completion_tokens": 196,
+          "prompt_tokens": 4190,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs: average_score used floor division instead of true division (app/calc.py), and both top_n (ap"
+        }
+      ],
+      "n_turns": 13,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 11
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.42,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.36,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.19,
+          "completion_tokens": 16,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 4,
+          "secs": 0.4,
+          "completion_tokens": 29,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 5,
+          "secs": 0.29,
+          "completion_tokens": 28,
+          "prompt_tokens": 1852,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 6,
+          "secs": 0.3,
+          "completion_tokens": 28,
+          "prompt_tokens": 2389,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 7,
+          "secs": 0.29,
+          "completion_tokens": 29,
+          "prompt_tokens": 2670,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 8,
+          "secs": 1.93,
+          "completion_tokens": 308,
+          "prompt_tokens": 3555,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 1.26,
+          "completion_tokens": 203,
+          "prompt_tokens": 3824,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 4049,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 0.85,
+          "completion_tokens": 138,
+          "prompt_tokens": 4099,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs:\n\n1. `app/calc.py` — `average_score` used floor division (`//`), returning an int instead of "
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 12
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.41,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\napp/\npytest.ini\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.36,
+          "completion_tokens": 50,
+          "prompt_tokens": 608,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "calc.py\nparser.py\nreport.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.21,
+          "completion_tokens": 16,
+          "prompt_tokens": 653,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\nrtionError\n_________________________ test_top_n_is_highest_first __________________________\n\n    def test_top_n_i"
+        },
+        {
+          "turn": 4,
+          "secs": 0.41,
+          "completion_tokens": 29,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from app.calc import average_score, pass_rate, top_n\n   4| from app.parser import parse"
+        },
+        {
+          "turn": 5,
+          "secs": 0.39,
+          "completion_tokens": 29,
+          "prompt_tokens": 2404,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Score aggregation.\"\"\"\n   2| \n   3| \n   4| def average_score(records):\n   5|     \"\"\"Mean score across records, a"
+        },
+        {
+          "turn": 6,
+          "secs": 0.41,
+          "completion_tokens": 49,
+          "prompt_tokens": 2737,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Human-readable report rendering.\"\"\"\n   2| \n   3| from app.calc import average_score, pass_rate\n   4| \n   5| \n  "
+        },
+        {
+          "turn": 7,
+          "secs": 0.54,
+          "completion_tokens": 68,
+          "prompt_tokens": 3018,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Parse the pipe-delimited records used by the ingest pipeline.\"\"\"\n   2| \n   3| FIELDS = (\"id\", \"name\", \"score\", "
+        },
+        {
+          "turn": 8,
+          "secs": 2.19,
+          "completion_tokens": 360,
+          "prompt_tokens": 3555,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/calc.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 1.25,
+          "completion_tokens": 203,
+          "prompt_tokens": 3807,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote app/report.py (597 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 4032,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n..........                                                               [100%]\n10 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.19,
+          "completion_tokens": 197,
+          "prompt_tokens": 4082,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed three bugs: integer floor division in average_score (now true division), and missing reverse=True in the"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 13
+    }
+  ]
+}

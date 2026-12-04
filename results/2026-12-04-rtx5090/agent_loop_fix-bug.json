@@ -1,0 +1,1478 @@
+{
+  "summary": {
+    "episodes": 13,
+    "solved": 13,
+    "turns_per_episode": [
+      8,
+      10,
+      11,
+      10,
+      11,
+      11,
+      9,
+      11,
+      11,
+      10,
+      9,
+      11,
+      11
+    ],
+    "total_turns": 133,
+    "malformed_turns": 0,
+    "malformed_breakdown": {},
+    "turn_latency_s": {
+      "min": 0.17,
+      "median": 0.3,
+      "max": 1.86
+    }
+  },
+  "episodes": [
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.71,
+          "completion_tokens": 34,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.38,
+          "completion_tokens": 51,
+          "prompt_tokens": 600,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.26,
+          "completion_tokens": 29,
+          "prompt_tokens": 640,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.33,
+          "completion_tokens": 26,
+          "prompt_tokens": 1025,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.25,
+          "completion_tokens": 29,
+          "prompt_tokens": 1065,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 1.85,
+          "completion_tokens": 299,
+          "prompt_tokens": 1510,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 7,
+          "secs": 0.25,
+          "completion_tokens": 16,
+          "prompt_tokens": 1795,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 8,
+          "secs": 0.54,
+          "completion_tokens": 81,
+          "prompt_tokens": 1844,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed the bug in statslib/core.py: median() returned only the upper middle element for even-length sequences. "
+        }
+      ],
+      "n_turns": 8,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 1
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.35,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.36,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.26,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.33,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.57,
+          "completion_tokens": 63,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 7,
+          "secs": 0.2,
+          "completion_tokens": 16,
+          "prompt_tokens": 1587,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 8,
+          "secs": 1.66,
+          "completion_tokens": 280,
+          "prompt_tokens": 2084,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 0.25,
+          "completion_tokens": 16,
+          "prompt_tokens": 2367,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 10,
+          "secs": 1.0,
+          "completion_tokens": 166,
+          "prompt_tokens": 2416,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length branch returned the upper middle element instead of the av"
+        }
+      ],
+      "n_turns": 10,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 2
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.41,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.36,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.24,
+          "completion_tokens": 26,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 689,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 5,
+          "secs": 0.29,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.29,
+          "completion_tokens": 27,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 7,
+          "secs": 0.24,
+          "completion_tokens": 27,
+          "prompt_tokens": 1587,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 8,
+          "secs": 0.23,
+          "completion_tokens": 26,
+          "prompt_tokens": 1641,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 9,
+          "secs": 1.67,
+          "completion_tokens": 281,
+          "prompt_tokens": 2148,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.25,
+          "completion_tokens": 16,
+          "prompt_tokens": 2432,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.04,
+          "completion_tokens": 173,
+          "prompt_tokens": 2481,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length branch returned only the upper middle element instead of t"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 3
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.41,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.26,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.28,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.43,
+          "completion_tokens": 54,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 7,
+          "secs": 0.62,
+          "completion_tokens": 69,
+          "prompt_tokens": 2016,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 8,
+          "secs": 1.37,
+          "completion_tokens": 233,
+          "prompt_tokens": 2084,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 2340,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 10,
+          "secs": 1.22,
+          "completion_tokens": 207,
+          "prompt_tokens": 2389,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length branch incorrectly returned ordered[mid] instead of the av"
+        }
+      ],
+      "n_turns": 10,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 4
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.37,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.25,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.28,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.22,
+          "completion_tokens": 16,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 7,
+          "secs": 0.37,
+          "completion_tokens": 40,
+          "prompt_tokens": 2016,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 8,
+          "secs": 0.26,
+          "completion_tokens": 27,
+          "prompt_tokens": 2084,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 9,
+          "secs": 1.41,
+          "completion_tokens": 245,
+          "prompt_tokens": 2138,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.17,
+          "completion_tokens": 16,
+          "prompt_tokens": 2406,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.38,
+          "completion_tokens": 237,
+          "prompt_tokens": 2455,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed the median() bug in statslib/core.py: the even-length branch returned only the upper middle element inst"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 5
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.43,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.26,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.26,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.29,
+          "completion_tokens": 27,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 7,
+          "secs": 0.24,
+          "completion_tokens": 27,
+          "prompt_tokens": 1587,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 8,
+          "secs": 0.23,
+          "completion_tokens": 26,
+          "prompt_tokens": 1641,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 9,
+          "secs": 1.74,
+          "completion_tokens": 296,
+          "prompt_tokens": 2148,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.22,
+          "completion_tokens": 16,
+          "prompt_tokens": 2429,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 0.7,
+          "completion_tokens": 110,
+          "prompt_tokens": 2478,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Found and fixed a bug in `statslib/core.py`: `median()` returned only the upper middle element for even-length"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 6
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.48,
+          "completion_tokens": 39,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 613,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 3,
+          "secs": 0.29,
+          "completion_tokens": 27,
+          "prompt_tokens": 1110,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.25,
+          "completion_tokens": 29,
+          "prompt_tokens": 1150,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 5,
+          "secs": 0.46,
+          "completion_tokens": 58,
+          "prompt_tokens": 1535,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.47,
+          "completion_tokens": 58,
+          "prompt_tokens": 1980,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 7,
+          "secs": 1.69,
+          "completion_tokens": 287,
+          "prompt_tokens": 2034,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 8,
+          "secs": 0.24,
+          "completion_tokens": 16,
+          "prompt_tokens": 2318,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 9,
+          "secs": 1.33,
+          "completion_tokens": 225,
+          "prompt_tokens": 2367,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length branch incorrectly returned only ordered[mid] (the upper m"
+        }
+      ],
+      "n_turns": 9,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 7
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.35,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.36,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.26,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.27,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.26,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.3,
+          "completion_tokens": 27,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 7,
+          "secs": 0.19,
+          "completion_tokens": 16,
+          "prompt_tokens": 1573,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 8,
+          "secs": 0.45,
+          "completion_tokens": 56,
+          "prompt_tokens": 2070,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 9,
+          "secs": 1.86,
+          "completion_tokens": 324,
+          "prompt_tokens": 2138,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.23,
+          "completion_tokens": 16,
+          "prompt_tokens": 2394,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.13,
+          "completion_tokens": 191,
+          "prompt_tokens": 2443,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length branch incorrectly returned ordered[mid] instead of the av"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 8
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.35,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.36,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.26,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.3,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.22,
+          "completion_tokens": 16,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 7,
+          "secs": 0.61,
+          "completion_tokens": 83,
+          "prompt_tokens": 2016,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 8,
+          "secs": 0.26,
+          "completion_tokens": 27,
+          "prompt_tokens": 2084,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 9,
+          "secs": 1.5,
+          "completion_tokens": 260,
+          "prompt_tokens": 2138,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.17,
+          "completion_tokens": 16,
+          "prompt_tokens": 2421,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.17,
+          "completion_tokens": 198,
+          "prompt_tokens": 2470,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed a bug in statslib/core.py: median() returned the upper middle element for even-length inputs instead of "
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 9
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.36,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.36,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.26,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.26,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.44,
+          "completion_tokens": 56,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 7,
+          "secs": 0.2,
+          "completion_tokens": 16,
+          "prompt_tokens": 1573,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 8,
+          "secs": 1.64,
+          "completion_tokens": 274,
+          "prompt_tokens": 2070,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 9,
+          "secs": 0.22,
+          "completion_tokens": 16,
+          "prompt_tokens": 2355,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 10,
+          "secs": 1.14,
+          "completion_tokens": 193,
+          "prompt_tokens": 2404,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length branch returned only the upper middle element (ordered[mid"
+        }
+      ],
+      "n_turns": 10,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 10
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.39,
+          "completion_tokens": 39,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.17,
+          "completion_tokens": 16,
+          "prompt_tokens": 613,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 3,
+          "secs": 0.28,
+          "completion_tokens": 27,
+          "prompt_tokens": 1110,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 4,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1150,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 5,
+          "secs": 0.43,
+          "completion_tokens": 56,
+          "prompt_tokens": 1535,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.48,
+          "completion_tokens": 62,
+          "prompt_tokens": 1980,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 7,
+          "secs": 1.68,
+          "completion_tokens": 291,
+          "prompt_tokens": 2048,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 8,
+          "secs": 0.23,
+          "completion_tokens": 16,
+          "prompt_tokens": 2304,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 9,
+          "secs": 1.18,
+          "completion_tokens": 203,
+          "prompt_tokens": 2353,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length branch returned only the upper middle element instead of t"
+        }
+      ],
+      "n_turns": 9,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 11
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.36,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.25,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.26,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.38,
+          "completion_tokens": 44,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 7,
+          "secs": 0.63,
+          "completion_tokens": 75,
+          "prompt_tokens": 2016,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 8,
+          "secs": 0.26,
+          "completion_tokens": 27,
+          "prompt_tokens": 2084,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 9,
+          "secs": 1.35,
+          "completion_tokens": 233,
+          "prompt_tokens": 2138,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 2394,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.3,
+          "completion_tokens": 222,
+          "prompt_tokens": 2443,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length case returned ordered[mid] (same as the odd case) instead "
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 12
+    },
+    {
+      "turns": [
+        {
+          "turn": 1,
+          "secs": 0.36,
+          "completion_tokens": 35,
+          "prompt_tokens": 551,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "README.md\npytest.ini\nstatslib/\ntests/"
+        },
+        {
+          "turn": 2,
+          "secs": 0.35,
+          "completion_tokens": 51,
+          "prompt_tokens": 609,
+          "n_calls": 2,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "core.py"
+        },
+        {
+          "turn": 3,
+          "secs": 0.25,
+          "completion_tokens": 29,
+          "prompt_tokens": 649,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| \"\"\"Small statistics helpers.\"\"\"\n   2| \n   3| \n   4| def mean(values):\n   5|     if not values:\n   6|         raise"
+        },
+        {
+          "turn": 4,
+          "secs": 0.27,
+          "completion_tokens": 26,
+          "prompt_tokens": 1034,
+          "n_calls": 1,
+          "tool": "list_dir",
+          "status": "ok",
+          "result_head": "test_core.py"
+        },
+        {
+          "turn": 5,
+          "secs": 0.24,
+          "completion_tokens": 29,
+          "prompt_tokens": 1074,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| import pytest\n   2| \n   3| from statslib.core import mean, median, spread, summary\n   4| \n   5| \n   6| def test_me"
+        },
+        {
+          "turn": 6,
+          "secs": 0.28,
+          "completion_tokens": 27,
+          "prompt_tokens": 1519,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| # statslib\n   2| \n   3| Small statistics helpers. Run the tests with `pytest -q`."
+        },
+        {
+          "turn": 7,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 1587,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=1\n..FF.F.                                                                  [100%]\n================================="
+        },
+        {
+          "turn": 8,
+          "secs": 0.44,
+          "completion_tokens": 55,
+          "prompt_tokens": 2084,
+          "n_calls": 1,
+          "tool": "read_file",
+          "status": "ok",
+          "result_head": "   1| [pytest]\n   2| pythonpath = ."
+        },
+        {
+          "turn": 9,
+          "secs": 1.36,
+          "completion_tokens": 233,
+          "prompt_tokens": 2138,
+          "n_calls": 1,
+          "tool": "write_file",
+          "status": "ok",
+          "result_head": "wrote statslib/core.py (718 bytes)"
+        },
+        {
+          "turn": 10,
+          "secs": 0.18,
+          "completion_tokens": 16,
+          "prompt_tokens": 2394,
+          "n_calls": 1,
+          "tool": "run_tests",
+          "status": "ok",
+          "result_head": "exit=0\n.......                                                                  [100%]\n7 passed in 0.01s\n"
+        },
+        {
+          "turn": 11,
+          "secs": 1.07,
+          "completion_tokens": 181,
+          "prompt_tokens": 2443,
+          "n_calls": 1,
+          "tool": "finish",
+          "status": "ok",
+          "result_head": "finished: Fixed median() in statslib/core.py: the even-length case returned ordered[mid] instead of the average of the t"
+        }
+      ],
+      "n_turns": 11,
+      "called_finish": true,
+      "tests_pass": true,
+      "tool_errors": 0,
+      "episode": 13
+    }
+  ]
+}

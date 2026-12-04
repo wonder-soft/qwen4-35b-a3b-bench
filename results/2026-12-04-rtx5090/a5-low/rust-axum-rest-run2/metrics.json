@@ -1,0 +1,15 @@
+{
+  "ttft_s": 0.195,
+  "total_s": 33.405,
+  "prompt_tokens": 722,
+  "completion_tokens": 6103,
+  "reasoning_chars": 13559,
+  "answer_chars": 7742,
+  "prompt_tok_s": 71.78,
+  "predicted_tok_s": 183.75,
+  "output_tok_s_wall": 182.69,
+  "files_extracted": [
+    "Cargo.toml",
+    "src/main.rs"
+  ]
+}

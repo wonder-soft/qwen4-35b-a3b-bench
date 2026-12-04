@@ -1,0 +1,16 @@
+{
+  "ttft_s": 0.135,
+  "total_s": 12.734,
+  "prompt_tokens": 622,
+  "completion_tokens": 2347,
+  "reasoning_chars": 1282,
+  "answer_chars": 7993,
+  "prompt_tok_s": 67.09,
+  "predicted_tok_s": 186.22,
+  "output_tok_s_wall": 184.31,
+  "files_extracted": [
+    "app/__init__.py",
+    "app/main.py",
+    "tests/test_api.py"
+  ]
+}

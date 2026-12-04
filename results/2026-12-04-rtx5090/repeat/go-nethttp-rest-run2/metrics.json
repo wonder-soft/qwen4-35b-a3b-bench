@@ -1,0 +1,16 @@
+{
+  "ttft_s": 0.181,
+  "total_s": 31.851,
+  "prompt_tokens": 627,
+  "completion_tokens": 5845,
+  "reasoning_chars": 10993,
+  "answer_chars": 7659,
+  "prompt_tok_s": 65.35,
+  "predicted_tok_s": 184.53,
+  "output_tok_s_wall": 183.51,
+  "files_extracted": [
+    "go.mod",
+    "main.go",
+    "main_test.go"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ttft_s": 0.218,
+  "total_s": 50.275,
+  "prompt_tokens": 821,
+  "completion_tokens": 9121,
+  "reasoning_chars": 22989,
+  "answer_chars": 7829,
+  "prompt_tok_s": 68.91,
+  "predicted_tok_s": 182.2,
+  "output_tok_s_wall": 181.42,
+  "files_extracted": [
+    "main.scala",
+    "main.test.scala"
+  ]
+}
